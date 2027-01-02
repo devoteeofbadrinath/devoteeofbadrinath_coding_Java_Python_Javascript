@@ -2,7 +2,7 @@ package Day1.Java.DynamicProgramming.FibonacciSeries;
 
 class FibonacciSeriesTopDownApproach {
     public static void main(String args[]) {
-        System.out.println(fibonacciSeriesTopDownApproach(4));
+        System.out.println(fibonacciSeriesTopDownApproach(3));
     }
 
     static int fibonacciSeriesTopDownApproach(int num) {
